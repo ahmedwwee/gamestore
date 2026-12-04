@@ -143,7 +143,7 @@
       "views": 1546,
       "msg_id": 26155,
       "chat_id": -1001893520557,
-      "image": "images/26155.jpg"
+      "image": null
     },
     "Zooba": {
       "deep_link": "https://t.me/kkn2bot?start=2695",
@@ -4522,6 +4522,6 @@
       "image": "images/26256.jpg"
     }
   },
-  "updated_at": "2026-12-04 17:05 UTC",
+  "updated_at": "2026-12-04 17:15 UTC",
   "total": 565
 }
