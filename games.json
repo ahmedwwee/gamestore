@@ -140,7 +140,7 @@
     "State of Survival": {
       "deep_link": "https://t.me/kkn2bot?start=2900",
       "post_link": "https://t.me/melo00n/26155",
-      "views": 1637,
+      "views": 1638,
       "msg_id": 26155,
       "chat_id": -1001893520557,
       "image": "images/26155.jpg"
@@ -1052,7 +1052,7 @@
     "Mech Assemble": {
       "deep_link": "https://t.me/kkn2bot?start=2896",
       "post_link": "https://t.me/melo00n/26153",
-      "views": 1394,
+      "views": 1395,
       "msg_id": 26153,
       "chat_id": -1001893520557,
       "image": "images/26153.jpg"
@@ -1436,7 +1436,7 @@
     "State.io": {
       "deep_link": "https://t.me/kkn2bot?start=2898",
       "post_link": "https://t.me/melo00n/26154",
-      "views": 1387,
+      "views": 1388,
       "msg_id": 26154,
       "chat_id": -1001893520557,
       "image": "images/26154.jpg"
@@ -3268,7 +3268,7 @@
     "Terraria": {
       "deep_link": "https://t.me/kkn2bot?start=2942",
       "post_link": "https://t.me/melo00n/26211",
-      "views": 1292,
+      "views": 1293,
       "msg_id": 26211,
       "chat_id": -1001893520557,
       "image": "images/26211.jpg"
@@ -4292,7 +4292,7 @@
     "🔥 Sky Force Reloaded الإصدار 2.06": {
       "deep_link": "https://t.me/kkn2bot?start=2892",
       "post_link": "https://t.me/melo00n/26147",
-      "views": 1471,
+      "views": 1472,
       "msg_id": 26147,
       "chat_id": -1001893520557,
       "image": "images/26147.jpg"
@@ -4308,7 +4308,7 @@
     "🚘 السفر الطويل": {
       "deep_link": "https://t.me/kkn2bot?start=2902",
       "post_link": "https://t.me/melo00n/26156",
-      "views": 1691,
+      "views": 1692,
       "msg_id": 26156,
       "chat_id": -1001893520557,
       "image": "images/26156.jpg"
@@ -4396,7 +4396,7 @@
     "🎮Hamburger Hill": {
       "deep_link": "https://t.me/kkn2bot?start=2926",
       "post_link": "https://t.me/melo00n/26192",
-      "views": 1436,
+      "views": 1437,
       "msg_id": 26192,
       "chat_id": -1001893520557,
       "image": "images/26192.jpg"
@@ -4436,7 +4436,7 @@
     "🎮Fishing Inc Legendary Catch": {
       "deep_link": "https://t.me/kkn2bot?start=2944",
       "post_link": "https://t.me/melo00n/26212",
-      "views": 1186,
+      "views": 1187,
       "msg_id": 26212,
       "chat_id": -1001893520557,
       "image": "images/26212.jpg"
@@ -4468,7 +4468,7 @@
     "🎮Cult of the Lamb": {
       "deep_link": "https://t.me/kkn2bot?start=2954",
       "post_link": "https://t.me/melo00n/26237",
-      "views": 1125,
+      "views": 1126,
       "msg_id": 26237,
       "chat_id": -1001893520557,
       "image": "images/26237.jpg"
@@ -4540,7 +4540,7 @@
     "No mans sky": {
       "deep_link": "https://t.me/kkn2bot?start=2976",
       "post_link": "https://t.me/melo00n/26296",
-      "views": 494,
+      "views": 499,
       "msg_id": 26296,
       "chat_id": -1001893520557,
       "image": "images/26296.jpg"
@@ -4548,12 +4548,20 @@
     "Candleman": {
       "deep_link": "https://t.me/kkn2bot?start=2978",
       "post_link": "https://t.me/melo00n/26300",
-      "views": 141,
+      "views": 153,
       "msg_id": 26300,
       "chat_id": -1001893520557,
       "image": "images/26300.jpg"
+    },
+    "🔫 far cry 3": {
+      "deep_link": "https://t.me/kkn2bot?start=2980",
+      "post_link": "https://t.me/melo00n/26301",
+      "views": 16,
+      "msg_id": 26301,
+      "chat_id": -1001893520557,
+      "image": "images/26301.jpg"
     }
   },
-  "updated_at": "2026-12-12 17:25 UTC",
-  "total": 569
+  "updated_at": "2026-12-12 17:35 UTC",
+  "total": 570
 }
