@@ -348,7 +348,7 @@
     "Minecraft": {
       "deep_link": "https://t.me/kkn2bot?start=2888",
       "post_link": "https://t.me/melo00n/26145",
-      "views": 1532,
+      "views": 1533,
       "msg_id": 26145,
       "chat_id": -1001893520557,
       "image": "images/26145.jpg"
@@ -1788,7 +1788,7 @@
     "SAKURA School Simulator": {
       "deep_link": "https://t.me/kkn2bot?start=2827",
       "post_link": "https://t.me/melo00n/26093",
-      "views": 1255,
+      "views": 1256,
       "msg_id": 26093,
       "chat_id": -1001893520557,
       "image": "images/26093.jpg"
@@ -4164,7 +4164,7 @@
     "🎮Farmer Crew": {
       "deep_link": "https://t.me/kkn2bot?start=2817",
       "post_link": "https://t.me/melo00n/26083",
-      "views": 1511,
+      "views": 1512,
       "msg_id": 26083,
       "chat_id": -1001893520557,
       "image": "images/26083.jpg"
@@ -4188,7 +4188,7 @@
     "🎮Wreckfest": {
       "deep_link": "https://t.me/kkn2bot?start=2825",
       "post_link": "https://t.me/melo00n/26092",
-      "views": 1180,
+      "views": 1181,
       "msg_id": 26092,
       "chat_id": -1001893520557,
       "image": "images/26092.jpg"
@@ -4196,7 +4196,7 @@
     "Westland Survival": {
       "deep_link": "https://t.me/kkn2bot?start=2829",
       "post_link": "https://t.me/melo00n/26094",
-      "views": 1328,
+      "views": 1329,
       "msg_id": 26094,
       "chat_id": -1001893520557,
       "image": "images/26094.jpg"
@@ -4284,7 +4284,7 @@
     "🎮Tempest Pirate": {
       "deep_link": "https://t.me/kkn2bot?start=2886",
       "post_link": "https://t.me/melo00n/26144",
-      "views": 1569,
+      "views": 1570,
       "msg_id": 26144,
       "chat_id": -1001893520557,
       "image": "images/26144.jpg"
@@ -4292,7 +4292,7 @@
     "🔥 Sky Force Reloaded الإصدار 2.06": {
       "deep_link": "https://t.me/kkn2bot?start=2892",
       "post_link": "https://t.me/melo00n/26147",
-      "views": 1514,
+      "views": 1515,
       "msg_id": 26147,
       "chat_id": -1001893520557,
       "image": "images/26147.jpg"
@@ -4316,7 +4316,7 @@
     "🎮Drift Runner": {
       "deep_link": "https://t.me/kkn2bot?start=2910",
       "post_link": "https://t.me/melo00n/26162",
-      "views": 1878,
+      "views": 1879,
       "msg_id": 26162,
       "chat_id": -1001893520557,
       "image": "images/26162.jpg"
@@ -4468,7 +4468,7 @@
     "🎮Cult of the Lamb": {
       "deep_link": "https://t.me/kkn2bot?start=2954",
       "post_link": "https://t.me/melo00n/26237",
-      "views": 1198,
+      "views": 1199,
       "msg_id": 26237,
       "chat_id": -1001893520557,
       "image": "images/26237.jpg"
@@ -4540,7 +4540,7 @@
     "No mans sky": {
       "deep_link": "https://t.me/kkn2bot?start=2976",
       "post_link": "https://t.me/melo00n/26296",
-      "views": 945,
+      "views": 949,
       "msg_id": 26296,
       "chat_id": -1001893520557,
       "image": "images/26296.jpg"
@@ -4548,7 +4548,7 @@
     "Candleman": {
       "deep_link": "https://t.me/kkn2bot?start=2978",
       "post_link": "https://t.me/melo00n/26300",
-      "views": 866,
+      "views": 870,
       "msg_id": 26300,
       "chat_id": -1001893520557,
       "image": "images/26300.jpg"
@@ -4556,12 +4556,20 @@
     "🔫 far cry 3": {
       "deep_link": "https://t.me/kkn2bot?start=2980",
       "post_link": "https://t.me/melo00n/26301",
-      "views": 907,
+      "views": 914,
       "msg_id": 26301,
       "chat_id": -1001893520557,
       "image": "images/26301.jpg"
+    },
+    "🎮Truckful": {
+      "deep_link": "https://t.me/kkn2bot?start=2984",
+      "post_link": "https://t.me/melo00n/26317",
+      "views": 27,
+      "msg_id": 26317,
+      "chat_id": -1001893520557,
+      "image": "images/26317.jpg"
     }
   },
-  "updated_at": "2026-12-17 17:45 UTC",
-  "total": 570
+  "updated_at": "2026-12-17 17:55 UTC",
+  "total": 571
 }
